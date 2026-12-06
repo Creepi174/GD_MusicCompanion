@@ -1,6 +1,6 @@
-# Tray Music Player (Godot 4.3+)
+# Music Companion (Godot 4.7.2)
 
-1. Open `project.godot` in Godot 4.3 or newer (4.4/4.5 work too).
+1. Open `project.godot` in Godot 4.7.2.
 2. Press F5 to run. The app starts hidden: look for the blue play icon in the system tray.
 3. Export for Windows: Project > Export > Windows Desktop. Under "Application" you can set the .exe icon.
 
