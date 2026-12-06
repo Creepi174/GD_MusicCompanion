@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Music Companion Logo">
+  <defs>
+    <!-- Hintergrund-Verlauf -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0"    stop-color="#4b32d6"/>
+      <stop offset="0.55" stop-color="#7a3ae8"/>
+      <stop offset="1"    stop-color="#c23ad0"/>
+    </linearGradient>
+
+    <!-- Geräte-Korpus -->
+    <linearGradient id="body" x1="0" y1="0" x2="0.45" y2="1">
+      <stop offset="0"    stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#eeedf6"/>
+      <stop offset="1"    stop-color="#cbc9dd"/>
+    </linearGradient>
+
+    <!-- Gehäuse-Kante / Dicke -->
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8d8aab"/>
+      <stop offset="1" stop-color="#605d7d"/>
+    </linearGradient>
+
+    <!-- Display -->
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14142e"/>
+      <stop offset="1" stop-color="#2d1f58"/>
+    </linearGradient>
+
+    <!-- Akzent-Verlauf für Waveform -->
+    <linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="-78" y1="0" x2="78" y2="0">
+      <stop offset="0"   stop-color="#43e0ff"/>
+      <stop offset="0.5" stop-color="#8b6bff"/>
+      <stop offset="1"   stop-color="#ff5bd0"/>
+    </linearGradient>
+
+    <!-- Verlauf für Schallwellen -->
+    <linearGradient id="waveArc" gradientUnits="userSpaceOnUse" x1="380" y1="60" x2="475" y2="150">
+      <stop offset="0"    stop-color="#43e0ff"/>
+      <stop offset="0.55" stop-color="#8b6bff"/>
+      <stop offset="1"    stop-color="#ff5bd0"/>
+    </linearGradient>
+
+    <!-- Verlauf für Noten -->
+    <linearGradient id="noteGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5ce6ff"/>
+      <stop offset="1" stop-color="#ff6ad9"/>
+    </linearGradient>
+
+    <!-- Play-Button -->
+    <linearGradient id="play" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a4bff"/>
+      <stop offset="1" stop-color="#c93ad4"/>
+    </linearGradient>
+
+    <!-- Clickwheel -->
+    <linearGradient id="wheel" x1="0.1" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d2d0e2"/>
+    </linearGradient>
+
+    <!-- Glanzlicht -->
+    <radialGradient id="gloss" cx="0.28" cy="0.12" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Aura hinter dem Gerät (Wiedergabe-Glühen) -->
+    <radialGradient id="glowGrad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#9b7bff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#9b7bff" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <!-- ============ Icon-Hintergrund ============ -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#gloss)" opacity="0.55"/>
+
+  <!-- ============ Wiedergabe-Aura ============ -->
+  <ellipse cx="268" cy="248" rx="200" ry="205" fill="url(#glowGrad)"/>
+  <ellipse cx="256" cy="252" rx="178" ry="198" fill="none"
+           stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"
+           transform="rotate(-10 256 252)"/>
+
+  <!-- ============ Gerät (leicht angewinkelte Perspektive) ============ -->
+  <g transform="translate(256 254)">
+    <g transform="matrix(0.96 -0.17 0.14 0.98 0 0)">
+
+      <!-- Schlagschatten -->
+      <ellipse cx="16" cy="182" rx="120" ry="24" fill="#1a0640" opacity="0.42" filter="url(#soft)"/>
+
+      <!-- Gehäuse-Dicke -->
+      <rect x="-94" y="-152" width="200" height="320" rx="38" fill="url(#edge)"/>
+
+      <!-- Korpus -->
+      <rect x="-100" y="-160" width="200" height="320" rx="38" fill="url(#body)"/>
+      <rect x="-100" y="-160" width="200" height="320" rx="38" fill="url(#gloss)" opacity="0.85"/>
+      <rect x="-100" y="-160" width="200" height="320" rx="38" fill="none"
+            stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.5"/>
+
+      <!-- Display -->
+      <rect x="-78" y="-138" width="156" height="112" rx="11" fill="url(#screen)"/>
+      <rect x="-78" y="-138" width="156" height="112" rx="11" fill="none"
+            stroke="#0a0a1e" stroke-opacity="0.55" stroke-width="1.5"/>
+
+      <!-- Display: Titelzeile -->
+      <rect x="-62" y="-128" width="58" height="5" rx="2.5" fill="#ffffff" opacity="0.28"/>
+      <circle cx="62" cy="-125.5" r="4" fill="#ff5bd0" opacity="0.85"/>
+
+      <!-- Display: Waveform -->
+      <g fill="url(#wave)">
+        <rect x="-73.5" y="-88"  width="7" height="20" rx="3.5"/>
+        <rect x="-59.5" y="-98"  width="7" height="40" rx="3.5"/>
+        <rect x="-45.5" y="-107" width="7" height="58" rx="3.5"/>
+        <rect x="-31.5" y="-101" width="7" height="46" rx="3.5"/>
+        <rect x="-17.5" y="-115" width="7" height="74" rx="3.5"/>
+        <rect x="-3.5"  y="-105" width="7" height="54" rx="3.5"/>
+        <rect x="10.5"  y="-97"  width="7" height="38" rx="3.5"/>
+        <rect x="24.5"  y="-109" width="7" height="62" rx="3.5"/>
+        <rect x="38.5"  y="-100" width="7" height="44" rx="3.5"/>
+        <rect x="52.5"  y="-92"  width="7" height="28" rx="3.5"/>
+        <rect x="66.5"  y="-87"  width="7" height="18" rx="3.5"/>
+      </g>
+
+      <!-- Display: Fortschrittsbalken -->
+      <rect x="-62" y="-46" width="124" height="4" rx="2" fill="#ffffff" opacity="0.16"/>
+      <rect x="-62" y="-46" width="74"  height="4" rx="2" fill="url(#wave)"/>
+
+      <!-- Clickwheel -->
+      <circle cx="0" cy="66" r="64" fill="url(#wheel)"/>
+      <circle cx="0" cy="66" r="64" fill="none" stroke="#a9a6c2" stroke-opacity="0.75" stroke-width="1.5"/>
+      <circle cx="0" cy="66" r="25" fill="url(#wheel)" stroke="#c3c0d6" stroke-width="1.5"/>
+
+      <!-- Play-Symbol -->
+      <path d="M -6 53 L 14 66 L -6 79 Z"
+            fill="url(#play)" stroke="url(#play)" stroke-width="6"
+            stroke-linejoin="round"/>
+
+      <!-- Glanzkante oben auf dem Wheel -->
+      <path d="M -46 30 A 64 64 0 0 1 12 6" fill="none"
+            stroke="#ffffff" stroke-opacity="0.85" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- ============ Schallwellen (Musik tritt aus) ============ -->
+  <g fill="none" stroke="url(#waveArc)" stroke-linecap="round">
+    <circle cx="392" cy="148" r="36" stroke-width="7"
+            stroke-dasharray="56.5 169.7" transform="rotate(-90 392 148)" opacity="0.95"/>
+    <circle cx="392" cy="148" r="62" stroke-width="6"
+            stroke-dasharray="97.4 292.2" transform="rotate(-90 392 148)" opacity="0.62"/>
+    <circle cx="392" cy="148" r="88" stroke-width="5"
+            stroke-dasharray="138.2 414.8" transform="rotate(-90 392 148)" opacity="0.34"/>
+  </g>
+
+  <!-- ============ Bewegungsspuren ============ -->
+  <g fill="none" stroke="url(#waveArc)" stroke-linecap="round"
+     stroke-dasharray="2 9" opacity="0.55">
+    <path d="M 366 274 C 386 264, 396 253, 402 243" stroke-width="3"/>
+    <path d="M 168 340 C 154 352, 143 361, 134 369" stroke-width="3"/>
+    <path d="M 148 224 C 136 217, 125 209, 118 203" stroke-width="2.5"/>
+  </g>
+
+  <!-- ============ Schwebende Noten ============ -->
+  <g fill="url(#noteGrad)">
+    <!-- Große Note rechts oben -->
+    <g transform="translate(404 236) rotate(14) scale(1.15)">
+      <ellipse cx="0" cy="0" rx="9" ry="6.5" transform="rotate(-20)"/>
+      <rect x="6" y="-40" width="4.5" height="40" rx="2.2"/>
+      <path d="M10.5 -40 C 26 -34, 28 -20, 16 -12 L 16 -5 C 34 -14, 34 -34, 10.5 -32 Z"/>
+    </g>
+    <!-- Note links unten -->
+    <g transform="translate(132 372) rotate(-16) scale(0.85)">
+      <ellipse cx="0" cy="0" rx="9" ry="6.5" transform="rotate(-20)"/>
+      <rect x="6" y="-40" width="4.5" height="40" rx="2.2"/>
+      <path d="M10.5 -40 C 26 -34, 28 -20, 16 -12 L 16 -5 C 34 -14, 34 -34, 10.5 -32 Z"/>
+    </g>
+    <!-- Kleine Note links oben -->
+    <g transform="translate(116 198) rotate(-10) scale(0.6)">
+      <ellipse cx="0" cy="0" rx="9" ry="6.5" transform="rotate(-20)"/>
+      <rect x="6" y="-40" width="4.5" height="40" rx="2.2"/>
+      <path d="M10.5 -40 C 26 -34, 28 -20, 16 -12 L 16 -5 C 34 -14, 34 -34, 10.5 -32 Z"/>
+    </g>
+  </g>
+
+  <!-- ============ Funken / Partikel ============ -->
+  <g fill="#ffffff">
+    <path d="M 362 66 l 3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 z" opacity="0.85"/>
+    <path d="M 468 208 l 2.5 6.5 6.5 2.5 -6.5 2.5 -2.5 6.5 -2.5 -6.5 -6.5 -2.5 6.5 -2.5 z" opacity="0.6"/>
+    <path d="M 96 292 l 2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2 z" opacity="0.45"/>
+  </g>
+</svg>
